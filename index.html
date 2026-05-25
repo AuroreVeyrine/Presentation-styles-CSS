@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les styles CSS</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Les styles CSS</h1>
+        <h2>Sommaire</h2>
+        <ol>
+            <li><a href="#couleur">La couleur</a></li>
+            <li><a href="#image">L'image</a></li>
+            <li><a href="#texte">Le texte</a>
+                <ol>
+                    <li><a href="#couleur-texte">La couleur</a></li>
+                    <li><a href="#graisse">La graisse</a></li>
+                    <li><a href="#italique">L'italique</a></li>
+                    <li><a href="#police">La police</a></li>
+                    <li><a href="#taille">La taille</a></li>
+                    <li><a href="#casse">La casse</a></li>
+                    <li><a href="#decoration">La décoration</a></li>
+                </ol>
+            </li>
+            <li><a href="#espace">L'espace</a>
+                <ol>
+                    <li><a href="#alignement">L'alignement</a></li>
+                    <li><a href="#hauteur-espacement">La hauteur et l'espacement</a></li>
+                </ol>
+            </li>
+            <li><a href="#marges-bordures">Les marges et bordures</a>
+            <ol>
+                <li><a href="#marges">Les marges intérieures et extérieures</a></li>
+                <li><a href="#bordures">Les bordures</a></li>
+            </ol>
+            </li>
+            <li><a href="#puces">Les listes à puces</a></li>
+        </ol>
+    </header>
+    <main>
+        <h3>L’arrière-plan</h3>
+        <p>Il existe plusieurs propriétés CSS permettant de personnaliser l’arrière-plan d’un site comme la couleur, les
+            images de fond ou encore leur affichage.</p>
+        <h4 id="couleur">1. La couleur</h4>
+        <p>Nous pouvons modifier la couleur grâce à la propriété "background-color" suivie de la couleur souhaitée. La couleur peut 
+            s'exprimer de trois manières différentes : par son nom, par son code hexadécimal précédé d'un dièse ou encore par son code RVB.</p>
+        <p class="exemple"><span>Par exemple</span>: Pour modifier la couleur du fond de la page Web complète en orange.</p>
+        <pre><code>body{
+    background-color: orange;
+}</code></pre>
+        <h4 id="image">2. L'image</h4>
+        <p>Nous pouvons ajouter et modifier l'image de fond grâce à la propriété "background" agrémentée de différentes
+            possibilités en fonction de l'action voulue.</p>
+        <p class="exemple"><span>Par exemple</span>: Pour ajouter une image de fond, définir sa position sur le fond (dans l'exemple 
+            ci-dessous en position centrée) et préciser sa répétition sur le fond de la page Web (ici une répétition sur l'axe 
+            vertical).</p>
+        <pre><code>body{
+    background-image: url(imagedefond.jpg);
+    background-position: center;
+    background-repeat: repeat-y;
+}</code></pre>
+        <h3>L'aspect du texte</h3>
+        <p>Il est possible de modifier de nombreux paramètres concernant le texte d'une page Web, tels que la couleur, 
+            la graisse, le style, la police, la taille, l'alignement ou encore les proportions.</p>
+        <h4 id="texte">3. Le texte</h4>
+        <p>Nous pouvons modifier des paramètres impactant directement le texte grâce aux propriétés CSS liées à "font" et "text" 
+            ainsi qu'à la propriété "color" permettant de modifier la couleur du texte.</p>
+            <h5 id="couleur-texte">a) La couleur</h5>
+            <p>Pour modifier la couleur d'un texte, on utilise la propriété "color" suivie de la couleur souhaitée.</p>
+            <p class="exemple"><span>Par exemple</span>: On applique ici une couleur bleu au texte.</p>
+        <pre><code>h2{
+    color: blue;
+}</code></pre>
+            <h5 id="graisse">b) La graisse</h5>
+            <p>Pour modifier la graisse d'un texte, on utilise la propriété "font-weight" suivie de la valeur de l'épaisseur voulue 
+                (100, 200, 300 etc.) ou tout simplement le nom de cette valeur comme bold, bolder, lighter etc.</p>
+            <p class="exemple"><span>Par exemple</span>: On met le texte en gras.</p>
+        <pre><code>h2{
+    font-weight: bold;
+}</code></pre>
+            <h5 id="italique">c) L'italique</h5>
+            <p>Pour mettre un texte en italique on utilise la propriété "font-style" en lui donnant une valeur comme italic, oblique etc.</p>
+            <p class="exemple"><span>Par exemple</span>: Ici on met le texte en oblique.</p>
+        <pre><code>h2{
+    font-style: oblique;
+}</code></pre>
+            <h5 id="police">d) La police</h5>
+            <p>Pour modifier la police d'un texte on utilise la propriété "font-family" avec le nom de la police souhaitée. Il est possible 
+                de définir plusieurs polices en les séparant par une virgule. Cela permet de définir celle qui pourront être utilisées dans 
+                l'ordre selon la compatibilité du navigateur de l'internaute.</p>
+            <p class="exemple"><span>Par exemple</span>: Ici on applique quatre polices, Georgia sera utilisée en priorité.</p>
+        <pre><code>h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}</code></pre>
+            <h5 id="taille">e) La taille</h5>
+            <p>Pour modifier la taille du texte on utilise la propriété "font-size" suivie de la taille choisie en pixels.</p>
+            <p class="exemple"><span>Par exemple</span>: Ici on applique une taille de 16 px.</p>
+        <pre><code>h2{
+    font-size: 16px
+}</code></pre>
+            <h5 id="casse">f) La casse</h5>
+            <p>Pour modifier la casse du texte on utilise la propriété "text-transform" suivie de la modification choisie 
+                (uppercase pour mettre en majuscules, lowercase pour mettre en minuscules, capitalize pour mettre la première lettre 
+                de chaque mot en majuscules).</p>
+            <p class="exemple"><span>Par exemple</span>: Ici on met le texte entièrement en majuscules.</p>
+        <pre><code>h2{
+    text-transform: uppercase;
+}</code></pre>
+            <h5 id="decoration">g) La décoration</h5>
+            <p>Pour changer la décoration des textes on utilise la propriété "text-decoration" suivie de "underline" pour souligner, 
+                "line-through" pour barrer etc.</p>
+            <p class="exemple"><span>Par exemple</span>: Ici on souligne le texte.</p>
+        <pre><code>h2{
+    text-decoration: underline;
+}</code></pre>
+        <h4 id="espace">4. L'espace</h4>
+        <p>Nous pouvons également adapter les espacements et agencement du texte.</p>
+        <h5 id="alignement">a) L'alignement</h5>
+        <p>Nous pouvons modifier l'alignement d'un texte en utilisant la propriété "text-align" suivie de la valeur "center" pour centrer, 
+            "right" pour mettre à droite ou encore "justify" pour le justifier.</p>
+        <p class="exemple"><span>Par exemple</span>: Pour un paragraphe, on centre le texte.</p>
+        <pre><code>p{
+    text-align: center;
+}</code></pre>
+        <h5 id="hauteur-espacement">b) La hauteur et l'espacement</h5>
+        <p>On utilise les propriétés "line-height" pour modifier la hauteur des lignes ainsi que "letter-spacing" pour modifier l'espacement 
+            entre les caractères, suivies d'une valeur en pixels.</p>
+        <p class="exemple"><span>Par exemple</span>: On modifie ici la hauteur des lignes de 18 pixels et l'espacement entre les lettres de 3 pixels.</p>
+        <pre><code>p{
+    line-height: 18px;
+    letter-spacing: 3px;
+}</code></pre>
+        <h3>Décoration des éléments</h3>
+        <p>Il est possible de personnaliser certains éléments de la page, comme des cadres avec bordures ou le style des listes 
+            à puces.</p>
+        <h4 id="marges-bordures">5. Les marges et bordures</h4>
+        <h5 id="marges">a) Les marges intérieures et extérieures</h5>
+        <p>Il est possible de modifier la marge intérieure d'un élément en utilisant la propriété "padding" ainsi que la propriété "margin" 
+            pour modifier les marges extérieures. Nous pouvons les agrémenter de la position de la marge que nous voulons modifier comme "bottom" 
+            pour le bas par exemple ou bien ne pas préciser, ce qui permettra d'affecter toutes les marges. Ainsi il suffira simplement d'indiquer 
+            la taille de notre modification en pixels.</p>
+        <p class="exemple"><span>Par exemple</span>: Pour créer une marge à gauche d'une image et créer une marge intérieure en bas de mon image.</p>
+        <pre><code>p{
+    margin-left: 10px;
+    padding-bottom: 20px;
+}</code></pre>
+        <h5 id="bordures">b) Les bordures</h5>
+        <p>Nous pouvons appliquer des paramètres permettant de créer un cadre pour structurer une page ou agrémenter une image tels que les bordures. 
+            Pour appliquer une bordure, on utilise la propriété "border", elle peut être également plus précise en spécifiant de quelle bordure il s'
+            agit comme "left" pour la bordure de gauche. Il faut ensuite indiquer sa taille en pixels, son type et sa couleur.</p>
+        <p class="exemple"><span>Par exemple</span>: Pour créer une bordure continue noire à droite de mon image.</p>
+        <pre><code>p{
+    border-right: 3px solid black;
+}</code></pre>
+        <h4 id="puces">6. Les listes à puces</h4>
+        <p>La personnalisation des puces d’une liste est également possible en CSS, grâce à la propriété "list-style". Elle peut se faire à l’aide de 
+            valeurs prédéfinies ou d’images avec "list-style-image".</p>
+        <p class="exemple"><span>Exemple 1</span>: Pour changer les puces d'une liste non ordonnée par des puces carrées.</p>
+        <pre><code>ul{
+    list-style: square;
+}</code></pre>
+        <p class="exemple"><span>Exemple 2</span>: Pour changer les puces d'une liste non ordonnée par des images.</p>
+        <pre><code>ul{
+    list-style-image: url("imagepuce.png");
+}</code></pre>
+    </main>
+    <footer>
+        <p>{ Aurore Veyrine - 12/05/2026 }</p>
+        <p>Source : <a href="https://media.istockphoto.com/id/2208152866/fr/vectoriel/image-de-fond-abstrait-g%C3%A9om%C3%A9trique-violet.jpg?s=2048x2048&w=is&k=20&c=HFXWTvT3shO8pOgLiVyG3RcpCBeLID9er-GbHoADjs8=">
+            Image de fond</a>
+        </p>
+    </footer>
+</body>
+
+</html>

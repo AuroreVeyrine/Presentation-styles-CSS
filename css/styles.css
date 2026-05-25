@@ -1,0 +1,118 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 80px 100px 65px 100px;
+    max-width: 100%;
+    text-align: justify;
+    background-color: #896f7a;
+    color: #ececec;
+    background: url(../images/image-fond.png) repeat-y;
+    background-size: cover ;
+    font-size: 12px;
+}
+
+header, main, footer{
+    background-color: rgb(143, 126, 133, 0.8);
+    border-radius: 20px;
+    padding:5px 50px 5px 50px ;
+    margin-bottom: 30px;
+    border-top: rgb(255, 255, 255, 0.8) 8px ridge;
+}
+
+header>ol, footer{
+    font-size: 14px;
+}
+
+h1, footer{
+    text-align: center;
+}
+
+/*Sommaire*/
+header ol li::marker{
+    color: #BFBFBE;
+}
+
+li>ol li::marker {
+    content: counter(list-item, lower-alpha) ") ";
+    color: #d4d4d4;
+}
+
+/*Liens*/
+a, a:visited {
+    text-decoration: none;
+    color: #703a71;
+    text-shadow: #3d222d 1px 0;
+    text-transform: uppercase;
+}
+
+a:hover, a:active, a:focus {
+    text-decoration: none;
+    text-shadow: #BFBFBE 1px 1px 3px;
+}
+
+li>ol>li>a, li>ol>li>a:visited {
+    color: #BFBFBE;
+    text-shadow: #383838 1px 0;
+    text-transform: none;
+}
+
+/*Titres*/
+h1, h2{
+    text-decoration: underline 1px #BFBFBE;
+    text-underline-offset: 3px;
+    text-transform: uppercase;
+}
+
+h2{
+    margin-left: 20px;
+}
+
+h3 {
+    font-size: 18px;
+    color: #703a71;
+    background-color: #BFBFBE;
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;
+    border-bottom: solid 2px;
+    text-transform: uppercase;
+}
+
+h4 {
+    font-size: 16px;
+    color:#BFBFBE;
+    text-transform: uppercase;    
+    background-color: #703a71;
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;
+    margin-right: 50%;
+    border-bottom: solid 2px;
+}
+
+h5{
+    font-size: 16px;
+    font-weight: normal;
+    font-style: italic;
+    color: #BFBFBE;
+    background-color: #6d5a6d;
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;
+    margin-right: 70%;
+    border-bottom: solid 2px;
+}
+
+/*Main>Contenu paragraphes*/
+p.exemple{
+    font-style: italic;
+    font-size: 10px;
+}
+
+p.exemple>span{
+    text-decoration: underline #BFBFBE;
+    font-style: normal;
+    font-size: 11px;
+}
+
+pre code{
+    color: #703a71;
+    font-weight: bolder;
+    text-shadow: #3d222d 1px 0;
+}
